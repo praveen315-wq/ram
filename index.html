@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAMAYANA - The Epic</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #100b08;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: rgba(0,0,0,0.8);
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    color: #ffcc66;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 100px 10%;
+    background:
+    linear-gradient(90deg, #100b08 15%, rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    color: #ffcc66;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 35px;
+    background: linear-gradient(45deg, #b66a12, #ffcf70);
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+}
+
+section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 42px;
+    color: #ffcc66;
+    margin-bottom: 40px;
+}
+
+.story {
+    background: #1c120c;
+}
+
+.story p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 2;
+    font-size: 18px;
+    color: #ddd;
+}
+
+.characters {
+    background: #100b08;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #25180f;
+    padding: 35px 20px;
+    border: 1px solid #8b5a25;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 25px #a76c22;
+}
+
+.card h2 {
+    color: #ffcc66;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.ending {
+    background: linear-gradient(90deg, #321707, #100b08);
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 25px;
+    color: #ffcc66;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero {
+        background-position: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RAMAYANA</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#story">Story</a>
+        <a href="#characters">Characters</a>
+        <a href="#ending">About</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>RAMAYANA</h1>
+        <p>
+            An Epic Journey of Dharma, Love, Courage and Victory.
+            Discover the legendary story of Lord Rama and the
+            battle between Good and Evil.
+        </p>
+        <button class="btn" onclick="exploreStory()">
+            EXPLORE THE EPIC
+        </button>
+    </div>
+</div>
+
+<section class="story" id="story">
+    <h2 class="section-title">THE STORY</h2>
+    <p>
+        Ramayana is one of India's greatest epics.
+        It tells the legendary journey of Lord Rama,
+        his wife Sita and his loyal brother Lakshmana.
+        When Sita is taken to Lanka by Ravana,
+        Rama begins a journey to rescue her with the
+        help of Hanuman and the Vanara army.
+        The epic teaches us about truth, courage,
+        devotion, loyalty and Dharma.
+    </p>
+</section>
+
+<section class="characters" id="characters">
+    <h2 class="section-title">MAIN CHARACTERS</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h2>Lord Rama</h2>
+            <p>The symbol of truth, courage, justice and Dharma.</p>
+        </div>
+
+        <div class="card">
+            <h2>Goddess Sita</h2>
+            <p>A symbol of strength, patience, love and devotion.</p>
+        </div>
+
+        <div class="card">
+            <h2>Hanuman</h2>
+            <p>The symbol of devotion, power and loyalty to Rama.</p>
+        </div>
+
+        <div class="card">
+            <h2>Ravana</h2>
+            <p>The powerful king of Lanka in the great epic.</p>
+        </div>
+
+        <div class="card">
+            <h2>Lakshmana</h2>
+            <p>Rama's loyal brother who stands beside him.</p>
+        </div>
+
+        <div class="card">
+            <h2>Vibhishana</h2>
+            <p>Ravana's brother who chooses the path of Dharma.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="ending" id="ending">
+    <h2 class="section-title">THE MESSAGE</h2>
+    <p>
+        "Truth always wins. Dharma is the path of victory."
+    </p>
+    <button class="btn" onclick="showMessage()">
+        DISCOVER THE MESSAGE
+    </button>
+</section>
+
+<footer>
+    <p>© 2026 RAMAYANA | THE ETERNAL EPIC</p>
+</footer>
+
+<script>
+function exploreStory() {
+    document.getElementById("story").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function showMessage() {
+    alert("Jai Shri Ram! Dharma always wins over Adharma.");
+}
+</script>
+
+</body>
+</html>
